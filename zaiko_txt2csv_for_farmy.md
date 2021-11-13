@@ -1,5 +1,3 @@
-# zaiko_txt2csv_for_farmy
-
 ## このスクリプトを使うユーザーの前提
 * [薬局レセプトシステム　ファーミー](https://www.moinetsystem.com/)を運用している
 * [みんなのお薬箱](https://minkusu.jp/usermypage)　
